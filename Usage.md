@@ -489,6 +489,6 @@ It should return something like this:
 ```
 
 ---
-## Change Log
+# Change Log
 
 You can find the Changelog in [CHANGELOG.md](./CHANGELOG.md).
